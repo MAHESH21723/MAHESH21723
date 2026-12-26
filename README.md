@@ -4,7 +4,7 @@
 
 # Hi, I'm Maheshwaran 👋
 
-**Game Developer at Sunomi AI Labs · Unity & C# · AR / VR / XR**
+**Game Developer · Unity & C# · AR / VR / XR**
 
 *Building smarter, immersive game worlds, one scene at a time.*
 
@@ -24,7 +24,7 @@ I'm a tech person at heart. I've worked with **Python**, **Java**, **C#** and **
 
 🎯 **My dream:** to work on XR (AR / VR / MR) at a great company, or to build my own XR company one day.
 
-- 💼 **Now:** Game Developer at **Sunomi AI Labs**, Bengaluru
+- 📍 **Based in:** Bengaluru
 - 🥽 **Focus:** AR / VR / XR experiences, gameplay programming, interactive 3D
 - 🌱 **Learning:** spatial computing, XR interaction design, AI in games
 - 📫 **Reach me:** [kmaheshwaran9965@gmail.com](mailto:kmaheshwaran9965@gmail.com)
@@ -33,7 +33,7 @@ I'm a tech person at heart. I've worked with **Python**, **Java**, **C#** and **
 
 | Role | Company | When | Where |
 |---|---|---|---|
-| **Game Developer** (full-time) | Sunomi AI Labs Pvt. Ltd. | Oct 2026 – present | Bengaluru, on-site |
+| **Game Developer** (full-time) | Sunomi AI Labs Pvt. Ltd. | Oct 2026 – Dec 2026 | Bengaluru, on-site |
 | **XR Developer Intern** | MH Cognition | Jun 2026 – Oct 2026 | Chennai, on-site |
 | **AR / VR & Game Development Training** | ARK Infosolutions Pvt. Ltd. | During college | |
 
@@ -44,7 +44,7 @@ I'm a tech person at heart. I've worked with **Python**, **Java**, **C#** and **
 
 | | Where | Year |
 |---|---|---|
-| **B.Tech, Artificial Intelligence & Data Science** (CGPA 8.1) | Dhanalakshmi Srinivasan College of Engineering, Coimbatore | 2022 – 2026 |
+| **B.Tech, Artificial Intelligence & Data Science** (CGPA 8.4) | Dhanalakshmi Srinivasan College of Engineering, Coimbatore | 2022 – 2026 |
 | **Higher Secondary (Computer Science with Maths)** | M.M. Higher Secondary School, Tenkasi | 2022 |
 
 ## 🛠️ Skills
